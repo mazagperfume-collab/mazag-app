@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مزاج</title>
+<meta name="description" content="مزاج - إدارة مخزون وتركيبات وأوردرات العطور">
+<meta name="theme-color" content="#6B3F51">
+<meta name="color-scheme" content="light">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مزاج">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<link rel="stylesheet" href="./css/app.css">
+</head>
+<body>
+<div class="app" id="app">
+  <header class="appbar" id="appbar">
+    <div class="appbar-inner">
+      <button class="icon-btn appbar-back" id="backBtn" type="button" aria-label="رجوع" hidden></button>
+      <h1 class="appbar-title" id="appTitle">مزاج</h1>
+      <div class="appbar-actions" id="appbarActions"></div>
+    </div>
+  </header>
+
+  <main class="view" id="view" tabindex="-1">
+    <div class="view-inner" id="viewInner">
+      <div class="boot">
+        <div class="boot-mark">م</div>
+        <p class="boot-text">جاري التحميل…</p>
+      </div>
+    </div>
+  </main>
+
+  <nav class="tabbar" id="tabbar" aria-label="التنقل الرئيسي"></nav>
+</div>
+
+<div id="sheet-root"></div>
+<div id="toast-root" aria-live="polite"></div>
+
+<noscript>
+  <div class="noscript">التطبيق محتاج JavaScript عشان يشتغل. فعّله من إعدادات المتصفح.</div>
+</noscript>
+
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,1605 @@
+[
+ {
+  "name_ar": "سوفاج ديور",
+  "name_en": "Sauvage",
+  "house": "Dior",
+  "gender": "رجالي",
+  "family": "فوجير عطري",
+  "notes": {
+   "top": [
+    "برغموت كالابريا",
+    "فلفل"
+   ],
+   "heart": [
+    "فلفل سيتشوان",
+    "لافندر",
+    "فلفل وردي",
+    "فيتيفر",
+    "باتشولي",
+    "جرانيوم",
+    "إيلمي"
+   ],
+   "base": [
+    "أمبروكسان",
+    "أرز",
+    "لبدانوم"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "يومي وللعمل",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": 4100,
+  "original_price_egp": 8465,
+  "source": "https://www.fragrantica.com/perfume/Dior/Sauvage-31861.html | https://halimperfumes.com/en/brands/technicoflor/"
+ },
+ {
+  "name_ar": "سوفاج الكسير",
+  "name_en": "Sauvage Elixir",
+  "house": "Dior",
+  "gender": "رجالي",
+  "family": "عطري",
+  "notes": {
+   "top": [
+    "جوزة الطيب",
+    "قرفة",
+    "هيل",
+    "جريب فروت"
+   ],
+   "heart": [
+    "لافندر"
+   ],
+   "base": [
+    "عرقسوس",
+    "صندل",
+    "عنبر",
+    "باتشولي",
+    "فيتيفر هايتي"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "كل المناسبات",
+  "longevity": "أكثر من ١٢ ساعة",
+  "oil_price_egp_per_kg": 4200,
+  "original_price_egp": 9480,
+  "source": "https://www.fragrantica.com/perfume/Dior/Sauvage-Elixir-68415.html | https://halimperfumes.com/en/brands/lutus/"
+ },
+ {
+  "name_ar": "بلو شانيل",
+  "name_en": "Bleu de Chanel",
+  "house": "Chanel",
+  "gender": "رجالي",
+  "family": "خشبي عطري",
+  "notes": {
+   "top": [
+    "جريب فروت",
+    "ليمون",
+    "نعناع",
+    "فلفل وردي"
+   ],
+   "heart": [
+    "زنجبيل",
+    "جوزة الطيب",
+    "أيزو إي سوبر",
+    "ياسمين"
+   ],
+   "base": [
+    "بخور",
+    "أرز",
+    "فيتيفر",
+    "صندل",
+    "باتشولي",
+    "لبدانوم",
+    "مسك أبيض"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "٦–٨ ساعات",
+  "oil_price_egp_per_kg": 3950,
+  "original_price_egp": 17647,
+  "source": "https://www.fragrantica.com/perfume/Chanel/Bleu-de-Chanel-9099.html | https://halimperfumes.com/en/brands/bell/"
+ },
+ {
+  "name_ar": "كريد افينتوس",
+  "name_en": "Aventus",
+  "house": "Creed",
+  "gender": "رجالي",
+  "family": "شيبر فواكه",
+  "notes": {
+   "top": [
+    "برغموت",
+    "كشمش أسود",
+    "تفاح",
+    "ليمون",
+    "فلفل وردي"
+   ],
+   "heart": [
+    "أناناس",
+    "باتشولي",
+    "ياسمين مغربي"
+   ],
+   "base": [
+    "خشب البتولا",
+    "مسك",
+    "طحلب البلوط",
+    "خشب الأرز",
+    "أمبروكسان"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "كل المناسبات",
+  "longevity": "٦–٨ ساعات",
+  "oil_price_egp_per_kg": 4500,
+  "original_price_egp": 27799,
+  "source": "https://www.fragrantica.com/perfume/Creed/Aventus-9828.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "وان مليون",
+  "name_en": "1 Million",
+  "house": "Paco Rabanne",
+  "gender": "رجالي",
+  "family": "خشبي حار",
+  "notes": {
+   "top": [
+    "يوسفي دموي",
+    "جريب فروت",
+    "نعناع"
+   ],
+   "heart": [
+    "قرفة",
+    "نوتات حارة",
+    "ورد"
+   ],
+   "base": [
+    "عنبر",
+    "جلد",
+    "نوتات خشبية",
+    "باتشولي هندي"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": 3800,
+  "original_price_egp": 7999,
+  "source": "https://www.fragrantica.com/perfume/Rabanne/1-Million-3747.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "انفكتوس",
+  "name_en": "Invictus",
+  "house": "Paco Rabanne",
+  "gender": "رجالي",
+  "family": "خشبي مائي",
+  "notes": {
+   "top": [
+    "نوتات بحرية",
+    "جريب فروت",
+    "يوسفي"
+   ],
+   "heart": [
+    "ورق الغار",
+    "ياسمين"
+   ],
+   "base": [
+    "عنبر رمادي",
+    "خشب الغاياك",
+    "طحلب البلوط",
+    "باتشولي"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "يومي وللعمل",
+  "longevity": "٤–٦ ساعات",
+  "oil_price_egp_per_kg": 3850,
+  "original_price_egp": 5649,
+  "source": "https://www.fragrantica.com/perfume/Rabanne/Invictus-18471.html | https://halimperfumes.com/en/brands/aromatic/"
+ },
+ {
+  "name_ar": "واي EDP",
+  "name_en": "Y Eau de Parfum",
+  "house": "Yves Saint Laurent",
+  "gender": "رجالي",
+  "family": "فوجير عطري",
+  "notes": {
+   "top": [
+    "تفاح",
+    "زنجبيل",
+    "برغموت"
+   ],
+   "heart": [
+    "مريمية",
+    "حبوب العرعر",
+    "جرانيوم"
+   ],
+   "base": [
+    "خشب عنبري",
+    "حبة التونكا",
+    "أرز",
+    "فيتيفر",
+    "لبان"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "يومي وللعمل",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": 4400,
+  "original_price_egp": 7700,
+  "source": "https://www.fragrantica.com/perfume/Yves-Saint-Laurent/Y-Eau-de-Parfum-50757.html | https://halimperfumes.com/en/brands/bell/"
+ },
+ {
+  "name_ar": "جان بول لومال اليكسير",
+  "name_en": "Le Male Elixir",
+  "house": "Jean Paul Gaultier",
+  "gender": "رجالي",
+  "family": "فوجير شرقي",
+  "notes": {
+   "top": [
+    "لافندر",
+    "نعناع"
+   ],
+   "heart": [
+    "فانيليا",
+    "بنزوين"
+   ],
+   "base": [
+    "عسل",
+    "حبة التونكا",
+    "تبغ"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "يومي وللعمل",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": 4000,
+  "original_price_egp": 7983,
+  "source": "https://www.fragrantica.com/perfume/Jean-Paul-Gaultier/Le-Male-Elixir-81642.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "الترامال",
+  "name_en": "Ultra Male",
+  "house": "Jean Paul Gaultier",
+  "gender": "رجالي",
+  "family": "فوجير شرقي",
+  "notes": {
+   "top": [
+    "كمثرى",
+    "لافندر",
+    "نعناع",
+    "برغموت",
+    "ليمون"
+   ],
+   "heart": [
+    "قرفة",
+    "مريمية",
+    "كراوية"
+   ],
+   "base": [
+    "غلاف الفانيليا",
+    "عنبر",
+    "باتشولي",
+    "أرز"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "يومي وللعمل",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": 3900,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Jean-Paul-Gaultier/Ultra-Male-30947.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "ارماني سترونجر وذ يو انتنس",
+  "name_en": "Stronger With You Intensely",
+  "house": "Giorgio Armani",
+  "gender": "رجالي",
+  "family": "فوجير شرقي",
+  "notes": {
+   "top": [
+    "فلفل وردي",
+    "عرعر",
+    "بنفسج"
+   ],
+   "heart": [
+    "توفي",
+    "قرفة",
+    "لافندر",
+    "مريمية"
+   ],
+   "base": [
+    "فانيليا",
+    "عنبر",
+    "حبة التونكا",
+    "شمواه"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "يومي وللعمل",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": 4400,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Giorgio-Armani/Emporio-Armani-Stronger-With-You-Intensely-52802.html | https://halimperfumes.com/en/brands/technicoflor/"
+ },
+ {
+  "name_ar": "ذا وان رجالي",
+  "name_en": "The One for Men EDP",
+  "house": "Dolce & Gabbana",
+  "gender": "رجالي",
+  "family": "خشبي حار",
+  "notes": {
+   "top": [
+    "جريب فروت",
+    "كزبرة",
+    "ريحان"
+   ],
+   "heart": [
+    "هيل",
+    "زنجبيل",
+    "زهر البرتقال"
+   ],
+   "base": [
+    "عنبر",
+    "تبغ",
+    "أرز"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "٦–٨ ساعات",
+  "oil_price_egp_per_kg": 4500,
+  "original_price_egp": 5149,
+  "source": "https://www.fragrantica.com/perfume/Dolce-Gabbana/The-One-for-Men-Eau-de-Parfum-31909.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "باد بوي",
+  "name_en": "Bad Boy",
+  "house": "Carolina Herrera",
+  "gender": "رجالي",
+  "family": "شرقي حار",
+  "notes": {
+   "top": [
+    "فلفل أبيض",
+    "برغموت",
+    "فلفل وردي"
+   ],
+   "heart": [
+    "خشب الأرز",
+    "مريمية"
+   ],
+   "base": [
+    "حبة التونكا",
+    "كاكاو"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "٤–٦ ساعات",
+  "oil_price_egp_per_kg": 4100,
+  "original_price_egp": 5130,
+  "source": "https://www.fragrantica.com/perfume/Carolina-Herrera/Bad-Boy-55449.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "ديور هوم انتنس",
+  "name_en": "Dior Homme Intense",
+  "house": "Dior",
+  "gender": "رجالي",
+  "family": "خشبي زهري مسكي",
+  "notes": {
+   "top": [
+    "لافندر"
+   ],
+   "heart": [
+    "إيريس",
+    "حب المسك",
+    "كمثرى"
+   ],
+   "base": [
+    "أرز فيرجينيا",
+    "فيتيفر"
+   ]
+  },
+  "season": "كل السنة",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": 4410,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Dior/Dior-Homme-Intense-2011-13016.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "اكوا دي جيو بروفومو",
+  "name_en": "Acqua di Gio Profumo",
+  "house": "Giorgio Armani",
+  "gender": "رجالي",
+  "family": "مائي عطري",
+  "notes": {
+   "top": [
+    "نوتات بحرية",
+    "برغموت"
+   ],
+   "heart": [
+    "إكليل الجبل",
+    "مريمية",
+    "جرانيوم"
+   ],
+   "base": [
+    "بخور",
+    "باتشولي"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "يومي وللعمل",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": 3725,
+  "original_price_egp": 5900,
+  "source": "https://www.fragrantica.com/perfume/Giorgio-Armani/Acqua-di-Gio-Profumo-29727.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "اليورسبورت شانيل",
+  "name_en": "Allure Homme Sport",
+  "house": "Chanel",
+  "gender": "رجالي",
+  "family": "خشبي حار",
+  "notes": {
+   "top": [
+    "برتقال",
+    "نوتات بحرية",
+    "ألدهيدات",
+    "يوسفي دموي"
+   ],
+   "heart": [
+    "فلفل",
+    "نيرولي",
+    "أرز"
+   ],
+   "base": [
+    "فانيليا",
+    "حبة التونكا",
+    "مسك أبيض",
+    "عنبر",
+    "فيتيفر",
+    "راتنج الإيلمي"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "٦–٨ ساعات",
+  "oil_price_egp_per_kg": 4687,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Chanel/Allure-Homme-Sport-607.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "سلفر سنت",
+  "name_en": "Silver Scent",
+  "house": "Jacques Bogart",
+  "gender": "رجالي",
+  "family": "خشبي شرقي",
+  "notes": {
+   "top": [
+    "زهر البرتقال",
+    "ليمون"
+   ],
+   "heart": [
+    "لافندر",
+    "هيل",
+    "جوزة الطيب",
+    "إكليل الجبل",
+    "كزبرة",
+    "جرانيوم"
+   ],
+   "base": [
+    "ليتشي",
+    "حبة التونكا",
+    "خشب الساج",
+    "فيتيفر"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": 4250,
+  "original_price_egp": 1539,
+  "source": "https://www.fragrantica.com/perfume/Jacques-Bogart/Silver-Scent-7794.html | https://halimperfumes.com/en/brands/technicoflor/"
+ },
+ {
+  "name_ar": "ايروس",
+  "name_en": "Eros",
+  "house": "Versace",
+  "gender": "رجالي",
+  "family": "فوجير عطري",
+  "notes": {
+   "top": [
+    "نعناع",
+    "تفاح أخضر",
+    "ليمون"
+   ],
+   "heart": [
+    "حبة التونكا",
+    "أمبروكسان",
+    "جرانيوم"
+   ],
+   "base": [
+    "فانيليا مدغشقر",
+    "أرز فيرجينيا",
+    "أرز أطلسي",
+    "فيتيفر",
+    "طحلب البلوط"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "يومي وللعمل",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": 3875,
+  "original_price_egp": 6029,
+  "source": "https://www.fragrantica.com/perfume/Versace/Eros-16657.html | https://halimperfumes.com/en/brands/technicoflor/"
+ },
+ {
+  "name_ar": "لطافه اسد",
+  "name_en": "Asad",
+  "house": "Lattafa",
+  "gender": "رجالي",
+  "family": "شرقي",
+  "notes": {
+   "top": [
+    "فلفل أسود",
+    "تبغ",
+    "أناناس"
+   ],
+   "heart": [
+    "باتشولي",
+    "بن",
+    "إيريس"
+   ],
+   "base": [
+    "فانيليا",
+    "عنبر",
+    "خشب جاف",
+    "بنزوين",
+    "لبدانوم"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": 3500,
+  "original_price_egp": 1279,
+  "source": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Asad-72821.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "لطافه خمره",
+  "name_en": "Khamrah",
+  "house": "Lattafa",
+  "gender": "مشترك",
+  "family": "شرقي حار",
+  "notes": {
+   "top": [
+    "قرفة",
+    "جوزة الطيب",
+    "برغموت"
+   ],
+   "heart": [
+    "تمر",
+    "برالين",
+    "مسك الروم",
+    "ماهونيال"
+   ],
+   "base": [
+    "فانيليا",
+    "حبة التونكا",
+    "خشب عنبري",
+    "مر",
+    "بنزوين",
+    "أكيغالاوود"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": 4475,
+  "original_price_egp": 1399,
+  "source": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Khamrah-75805.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "هواس",
+  "name_en": "Hawas",
+  "house": "Rasasi",
+  "gender": "رجالي",
+  "family": "مائي عطري",
+  "notes": {
+   "top": [
+    "تفاح",
+    "برغموت",
+    "ليمون",
+    "قرفة"
+   ],
+   "heart": [
+    "نوتات مائية",
+    "برقوق",
+    "زهر البرتقال",
+    "هيل"
+   ],
+   "base": [
+    "عنبر رمادي",
+    "مسك",
+    "باتشولي",
+    "خشب بحري"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "يومي وللعمل",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": null,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Rasasi/Hawas-for-Him-46890.html"
+ },
+ {
+  "name_ar": "كلوب دي نوي انتنس مان",
+  "name_en": "Club de Nuit Intense Man",
+  "house": "Armaf",
+  "gender": "رجالي",
+  "family": "خشبي حار",
+  "notes": {
+   "top": [
+    "ليمون",
+    "أناناس",
+    "برغموت",
+    "كشمش أسود",
+    "تفاح"
+   ],
+   "heart": [
+    "خشب البتولا",
+    "ياسمين",
+    "ورد"
+   ],
+   "base": [
+    "مسك",
+    "عنبر رمادي",
+    "باتشولي",
+    "فانيليا"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": null,
+  "original_price_egp": 4100,
+  "source": "https://www.fragrantica.com/perfume/Armaf/Club-de-Nuit-Intense-Man-34696.html"
+ },
+ {
+  "name_ar": "لافي بيل",
+  "name_en": "La Vie Est Belle",
+  "house": "Lancome",
+  "gender": "نسائي",
+  "family": "زهري فواكه جورماند",
+  "notes": {
+   "top": [
+    "كشمش أسود",
+    "كمثرى"
+   ],
+   "heart": [
+    "إيريس",
+    "ياسمين",
+    "زهر البرتقال"
+   ],
+   "base": [
+    "برالين",
+    "فانيليا",
+    "باتشولي",
+    "حبة التونكا"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومواعيد",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": 4000,
+  "original_price_egp": 8392,
+  "source": "https://www.fragrantica.com/perfume/Lancome/La-Vie-Est-Belle-14982.html | https://halimperfumes.com/en/brands/general-aromatic/"
+ },
+ {
+  "name_ar": "ليبر",
+  "name_en": "Libre",
+  "house": "Yves Saint Laurent",
+  "gender": "نسائي",
+  "family": "فوجير شرقي",
+  "notes": {
+   "top": [
+    "لافندر",
+    "يوسفي",
+    "كشمش أسود",
+    "بتيغرين"
+   ],
+   "heart": [
+    "لافندر",
+    "زهر البرتقال",
+    "ياسمين"
+   ],
+   "base": [
+    "فانيليا مدغشقر",
+    "مسك",
+    "أرز",
+    "عنبر رمادي"
+   ]
+  },
+  "season": "كل السنة",
+  "occasion": "يومي وللعمل",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": 4012,
+  "original_price_egp": 8015,
+  "source": "https://www.fragrantica.com/perfume/Yves-Saint-Laurent/Libre-56077.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "ايدول لانكوم",
+  "name_en": "Idole",
+  "house": "Lancome",
+  "gender": "نسائي",
+  "family": "شيبر زهري",
+  "notes": {
+   "top": [
+    "كمثرى",
+    "برغموت",
+    "فلفل وردي"
+   ],
+   "heart": [
+    "ورد",
+    "ياسمين"
+   ],
+   "base": [
+    "مسك أبيض",
+    "فانيليا",
+    "باتشولي",
+    "أرز"
+   ]
+  },
+  "season": "كل السنة",
+  "occasion": "كل المناسبات",
+  "longevity": "٦–٨ ساعات",
+  "oil_price_egp_per_kg": 4087,
+  "original_price_egp": 7283,
+  "source": "https://www.fragrantica.com/perfume/Lancome/Idole-55795.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "جود جيرل",
+  "name_en": "Good Girl",
+  "house": "Carolina Herrera",
+  "gender": "نسائي",
+  "family": "شرقي زهري",
+  "notes": {
+   "top": [
+    "لوز",
+    "بن",
+    "برغموت",
+    "ليمون"
+   ],
+   "heart": [
+    "مسك الروم",
+    "ياسمين سامباك",
+    "زهر البرتقال",
+    "ورد بلغاري",
+    "جذور السوسن"
+   ],
+   "base": [
+    "حبة التونكا",
+    "كاكاو",
+    "فانيليا",
+    "برالين",
+    "صندل",
+    "مسك",
+    "عنبر",
+    "خشب الكشمير",
+    "باتشولي",
+    "قرفة",
+    "أرز"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": 4000,
+  "original_price_egp": 6959,
+  "source": "https://www.fragrantica.com/perfume/Carolina-Herrera/Good-Girl-39681.html | https://halimperfumes.com/en/brands/technicoflor/"
+ },
+ {
+  "name_ar": "بلاك اوبيوم",
+  "name_en": "Black Opium",
+  "house": "Yves Saint Laurent",
+  "gender": "نسائي",
+  "family": "شرقي فانيليا",
+  "notes": {
+   "top": [
+    "كمثرى",
+    "فلفل وردي",
+    "زهر البرتقال"
+   ],
+   "heart": [
+    "بن",
+    "ياسمين",
+    "لوز مر",
+    "عرقسوس"
+   ],
+   "base": [
+    "فانيليا",
+    "باتشولي",
+    "خشب الكشمير",
+    "أرز"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومواعيد",
+  "longevity": "٦–٨ ساعات",
+  "oil_price_egp_per_kg": 3775,
+  "original_price_egp": 9249,
+  "source": "https://www.fragrantica.com/perfume/Yves-Saint-Laurent/Black-Opium-25324.html | https://halimperfumes.com/en/brands/romessence/"
+ },
+ {
+  "name_ar": "مس ديور",
+  "name_en": "Miss Dior",
+  "house": "Dior",
+  "gender": "نسائي",
+  "family": "شيبر زهري",
+  "notes": {
+   "top": [
+    "فلفل وردي",
+    "برتقال أحمر",
+    "برتقال حلو",
+    "يوسفي",
+    "برغموت كالابريا",
+    "ليمون"
+   ],
+   "heart": [
+    "ورد غراس",
+    "ورد دمشقي",
+    "ورق الياسمين"
+   ],
+   "base": [
+    "باتشولي",
+    "خشب الورد"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "كل المناسبات",
+  "longevity": "٦–٨ ساعات",
+  "oil_price_egp_per_kg": null,
+  "original_price_egp": 9560,
+  "source": "https://www.fragrantica.com/perfume/Dior/Miss-Dior-Eau-de-Parfum-2017-45202.html"
+ },
+ {
+  "name_ar": "كوكو مودموازيل",
+  "name_en": "Coco Mademoiselle",
+  "house": "Chanel",
+  "gender": "نسائي",
+  "family": "شرقي زهري",
+  "notes": {
+   "top": [
+    "برتقال",
+    "يوسفي",
+    "برغموت",
+    "زهر البرتقال"
+   ],
+   "heart": [
+    "ورد تركي",
+    "ياسمين",
+    "ميموزا",
+    "إيلنغ إيلنغ"
+   ],
+   "base": [
+    "باتشولي",
+    "مسك أبيض",
+    "فانيليا",
+    "فيتيفر",
+    "حبة التونكا",
+    "أوبوبوناكس"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": 3475,
+  "original_price_egp": 13835,
+  "source": "https://www.fragrantica.com/perfume/Chanel/Coco-Mademoiselle-611.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "بربري هير",
+  "name_en": "Burberry Her",
+  "house": "Burberry",
+  "gender": "نسائي",
+  "family": "زهري فواكه جورماند",
+  "notes": {
+   "top": [
+    "فراولة",
+    "توت العليق",
+    "توت أسود",
+    "كرز حامض",
+    "كشمش أسود",
+    "يوسفي",
+    "ليمون"
+   ],
+   "heart": [
+    "بنفسج",
+    "ياسمين"
+   ],
+   "base": [
+    "مسك",
+    "فانيليا",
+    "كاشميران",
+    "نوتات خشبية",
+    "عنبر",
+    "طحلب البلوط",
+    "باتشولي"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "سهرات ومواعيد",
+  "longevity": "٦–٨ ساعات",
+  "oil_price_egp_per_kg": 3900,
+  "original_price_egp": 6296,
+  "source": "https://www.fragrantica.com/perfume/Burberry/Burberry-Her-51694.html | https://halimperfumes.com/en/brands/sfa/"
+ },
+ {
+  "name_ar": "جادور",
+  "name_en": "J'adore",
+  "house": "Dior",
+  "gender": "نسائي",
+  "family": "زهري فواكه",
+  "notes": {
+   "top": [
+    "كمثرى",
+    "شمام",
+    "ماغنوليا",
+    "خوخ",
+    "يوسفي",
+    "برغموت"
+   ],
+   "heart": [
+    "ياسمين",
+    "زنبق الوادي",
+    "مسك الروم",
+    "فريزيا",
+    "ورد",
+    "أوركيد",
+    "بنفسج",
+    "برقوق"
+   ],
+   "base": [
+    "مسك",
+    "فانيليا",
+    "أرز",
+    "توت أسود"
+   ]
+  },
+  "season": "كل السنة",
+  "occasion": "كل المناسبات",
+  "longevity": "٦–٨ ساعات",
+  "oil_price_egp_per_kg": 3500,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Dior/J-adore-210.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "سى ارمانى",
+  "name_en": "Si",
+  "house": "Giorgio Armani",
+  "gender": "نسائي",
+  "family": "شيبر فواكه",
+  "notes": {
+   "top": [
+    "كشمش أسود"
+   ],
+   "heart": [
+    "ورد مايو",
+    "فريزيا"
+   ],
+   "base": [
+    "فانيليا",
+    "باتشولي",
+    "نوتات خشبية",
+    "أمبروكسان"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "كل المناسبات",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": 3725,
+  "original_price_egp": 6845,
+  "source": "https://www.fragrantica.com/perfume/Giorgio-Armani/Si-18453.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "اولمبيا",
+  "name_en": "Olympéa",
+  "house": "Paco Rabanne",
+  "gender": "نسائي",
+  "family": "شرقي زهري",
+  "notes": {
+   "top": [
+    "ياسمين الماء",
+    "يوسفي أخضر",
+    "زهرة الزنجبيل"
+   ],
+   "heart": [
+    "فانيليا",
+    "ملح"
+   ],
+   "base": [
+    "خشب الكشمير",
+    "عنبر رمادي",
+    "صندل"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": 3950,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Rabanne/Olympea-31666.html | https://halimperfumes.com/en/brands/sfa/"
+ },
+ {
+  "name_ar": "يارا",
+  "name_en": "Yara",
+  "house": "Lattafa",
+  "gender": "نسائي",
+  "family": "شرقي فانيليا",
+  "notes": {
+   "top": [
+    "أوركيد",
+    "هيليوتروب",
+    "يوسفي"
+   ],
+   "heart": [
+    "أكورد جورماند",
+    "فواكه استوائية"
+   ],
+   "base": [
+    "فانيليا",
+    "مسك",
+    "صندل"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومواعيد",
+  "longevity": "٤–٦ ساعات",
+  "oil_price_egp_per_kg": 3450,
+  "original_price_egp": 1260,
+  "source": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Yara-76880.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "سكاندل",
+  "name_en": "Scandal",
+  "house": "Jean Paul Gaultier",
+  "gender": "نسائي",
+  "family": "شيبر زهري",
+  "notes": {
+   "top": [
+    "برتقال أحمر",
+    "يوسفي"
+   ],
+   "heart": [
+    "عسل",
+    "غاردينيا",
+    "زهر البرتقال",
+    "ياسمين",
+    "خوخ"
+   ],
+   "base": [
+    "شمع العسل",
+    "كراميل",
+    "باتشولي",
+    "عرقسوس"
+   ]
+  },
+  "season": "كل السنة",
+  "occasion": "كل المناسبات",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": 3805,
+  "original_price_egp": 7326,
+  "source": "https://www.fragrantica.com/perfume/Jean-Paul-Gaultier/Scandal-45651.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "بكرات روج",
+  "name_en": "Baccarat Rouge 540",
+  "house": "Maison Francis Kurkdjian",
+  "gender": "مشترك",
+  "family": "شرقي زهري",
+  "notes": {
+   "top": [
+    "زعفران",
+    "ياسمين"
+   ],
+   "heart": [
+    "خشب عنبري",
+    "عنبر رمادي",
+    "هيديون"
+   ],
+   "base": [
+    "راتنج التنوب",
+    "أرز",
+    "سكر",
+    "أمبروكسان",
+    "طحلب البلوط"
+   ]
+  },
+  "season": "كل السنة",
+  "occasion": "كل المناسبات",
+  "longevity": null,
+  "oil_price_egp_per_kg": 5635,
+  "original_price_egp": null,
+  "source": "https://www.scentiamo.com/perfume/fragrantica-33519 | https://halimperfumes.com/en/brands/technicoflor/"
+ },
+ {
+  "name_ar": "اربا بورا",
+  "name_en": "Erba Pura",
+  "house": "Xerjoff",
+  "gender": "مشترك",
+  "family": "شرقي",
+  "notes": {
+   "top": [
+    "برتقال صقلي",
+    "برغموت كالابريا",
+    "ليمون صقلي"
+   ],
+   "heart": [
+    "فواكه"
+   ],
+   "base": [
+    "مسك أبيض",
+    "فانيليا مدغشقر",
+    "عنبر"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "أكثر من ١٢ ساعة",
+  "oil_price_egp_per_kg": 5100,
+  "original_price_egp": 15599,
+  "source": "https://www.fragrantica.com/perfume/Xerjoff/Erba-Pura-55157.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "لايتون",
+  "name_en": "Layton",
+  "house": "Parfums de Marly",
+  "gender": "مشترك",
+  "family": "شرقي زهري",
+  "notes": {
+   "top": [
+    "تفاح",
+    "لافندر",
+    "برغموت",
+    "يوسفي"
+   ],
+   "heart": [
+    "جرانيوم",
+    "بنفسج",
+    "ياسمين"
+   ],
+   "base": [
+    "فانيليا",
+    "هيل",
+    "صندل",
+    "فلفل",
+    "خشب الغاياك",
+    "باتشولي",
+    "أمبرماكس",
+    "كومارين"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": 6937,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Parfums-de-Marly/Layton-39314.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "هاشيفات",
+  "name_en": "Hacivat",
+  "house": "Nishane",
+  "gender": "مشترك",
+  "family": "شيبر",
+  "notes": {
+   "top": [
+    "أناناس",
+    "جريب فروت",
+    "برغموت"
+   ],
+   "heart": [
+    "أرز",
+    "باتشولي",
+    "ياسمين"
+   ],
+   "base": [
+    "طحلب البلوط",
+    "نوتات خشبية"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "كل المناسبات",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": 4900,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Nishane/Hacivat-44174.html | https://halimperfumes.com/en/brands/essences-parfums/"
+ },
+ {
+  "name_ar": "الكسندرا 2",
+  "name_en": "Alexandria II",
+  "house": "Xerjoff",
+  "gender": "مشترك",
+  "family": "خشبي شرقي",
+  "notes": {
+   "top": [
+    "خشب الورد",
+    "لافندر",
+    "قرفة",
+    "تفاح"
+   ],
+   "heart": [
+    "ورد",
+    "أرز",
+    "زنبق الوادي"
+   ],
+   "base": [
+    "عود",
+    "صندل",
+    "عنبر",
+    "فانيليا",
+    "مسك"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "أكثر من ١٢ ساعة",
+  "oil_price_egp_per_kg": 5705,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Xerjoff/Alexandria-II-17786.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "رد توباكو",
+  "name_en": "Red Tobacco",
+  "house": "Mancera",
+  "gender": "مشترك",
+  "family": "خشبي حار",
+  "notes": {
+   "top": [
+    "قرفة",
+    "عود",
+    "بخور",
+    "زعفران",
+    "جوزة الطيب",
+    "تفاح أخضر",
+    "كمثرى بيضاء"
+   ],
+   "heart": [
+    "باتشولي",
+    "ياسمين"
+   ],
+   "base": [
+    "تبغ",
+    "فانيليا مدغشقر",
+    "عنبر",
+    "صندل",
+    "خشب الغاياك",
+    "مسك أبيض",
+    "فيتيفر هايتي"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "أكثر من ١٢ ساعة",
+  "oil_price_egp_per_kg": 4950,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Mancera/Red-Tobacco-46663.html | https://halimperfumes.com/en/brands/essences-parfums/"
+ },
+ {
+  "name_ar": "روز فانيليا",
+  "name_en": "Roses Vanille",
+  "house": "Mancera",
+  "gender": "نسائي",
+  "family": "شرقي فانيليا",
+  "notes": {
+   "top": [
+    "ليمون إيطالي"
+   ],
+   "heart": [
+    "ورد تركي"
+   ],
+   "base": [
+    "فانيليا",
+    "مسك أبيض",
+    "أرز"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومواعيد",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": 4200,
+  "original_price_egp": 5599,
+  "source": "https://www.fragrantica.com/perfume/Mancera/Roses-Vanille-15210.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "بيانكو لاتيه",
+  "name_en": "Bianco Latte",
+  "house": "Giardini di Toscana",
+  "gender": "مشترك",
+  "family": "شرقي فانيليا",
+  "notes": {
+   "top": [
+    "كراميل"
+   ],
+   "heart": [
+    "كومارين",
+    "عسل"
+   ],
+   "base": [
+    "فانيليا",
+    "مسك أبيض"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومواعيد",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": 3950,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Giardini-Di-Toscana/Bianco-Latte-64757.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "جراند سوار",
+  "name_en": "Grand Soir",
+  "house": "Maison Francis Kurkdjian",
+  "gender": "مشترك",
+  "family": "شرقي",
+  "notes": {
+   "top": [
+    "لبدانوم إسباني",
+    "برتقال"
+   ],
+   "heart": [
+    "لافندر",
+    "بنزوين سيامي"
+   ],
+   "base": [
+    "عنبر",
+    "فانيليا",
+    "حبة التونكا",
+    "مسك",
+    "أرز"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": 4950,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Maison-Francis-Kurkdjian/Grand-Soir-40816.html | https://halimperfumes.com/en/brands/technicoflor/"
+ },
+ {
+  "name_ar": "توباكو فانيليا",
+  "name_en": "Tobacco Vanille",
+  "house": "Tom Ford",
+  "gender": "مشترك",
+  "family": "شرقي حار",
+  "notes": {
+   "top": [
+    "ورق التبغ",
+    "نوتات حارة"
+   ],
+   "heart": [
+    "فانيليا",
+    "كاكاو",
+    "حبة التونكا",
+    "زهر التبغ"
+   ],
+   "base": [
+    "فواكه مجففة",
+    "نوتات خشبية"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": 4750,
+  "original_price_egp": 28080,
+  "source": "https://www.fragrantica.com/perfume/Tom-Ford/Tobacco-Vanille-1825.html | https://halimperfumes.com/en/brands/bell/"
+ },
+ {
+  "name_ar": "نوار اكستريم EDP",
+  "name_en": "Noir Extreme",
+  "house": "Tom Ford",
+  "gender": "رجالي",
+  "family": "خشبي شرقي",
+  "notes": {
+   "top": [
+    "هيل",
+    "جوزة الطيب",
+    "زعفران",
+    "يوسفي",
+    "نيرولي"
+   ],
+   "heart": [
+    "كلفي",
+    "ورد",
+    "مستكة",
+    "زهر البرتقال",
+    "ياسمين"
+   ],
+   "base": [
+    "فانيليا",
+    "عنبر",
+    "نوتات خشبية",
+    "صندل"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": 4550,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Tom-Ford/Noir-Extreme-29675.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "بلاك افغانو",
+  "name_en": "Black Afgano",
+  "house": "Nasomatto",
+  "gender": "مشترك",
+  "family": "خشبي عطري",
+  "notes": {
+   "top": [
+    "قنب",
+    "نوتات خضراء",
+    "دافانا",
+    "زعفران",
+    "زعتر"
+   ],
+   "heart": [
+    "راتنجات",
+    "نوتات خشبية",
+    "تبغ",
+    "بن",
+    "قرفة",
+    "بنفسج",
+    "توت العليق"
+   ],
+   "base": [
+    "عود",
+    "بخور",
+    "عنبر",
+    "نوتات حيوانية",
+    "خشب الغاياك",
+    "مسك",
+    "أرز",
+    "تونكا",
+    "بلسم جورجان",
+    "أمبروكسان",
+    "فانيليا"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومناسبات",
+  "longevity": "أكثر من ١٢ ساعة",
+  "oil_price_egp_per_kg": 6285,
+  "original_price_egp": 9849,
+  "source": "https://www.fragrantica.com/perfume/Nasomatto/Black-Afgano-6472.html | https://halimperfumes.com/en/brands/givaudan/"
+ },
+ {
+  "name_ar": "بلجاري تايجر",
+  "name_en": "Tygar",
+  "house": "Bvlgari",
+  "gender": "رجالي",
+  "family": "حمضي عطري",
+  "notes": {
+   "top": [
+    "جريب فروت"
+   ],
+   "heart": [
+    "زنجبيل",
+    "حب المسك"
+   ],
+   "base": [
+    "أمبروكسان",
+    "مسك",
+    "فيتيفر",
+    "باتشولي"
+   ]
+  },
+  "season": "الصيف",
+  "occasion": "يومي وللعمل",
+  "longevity": "٨–١٠ ساعات",
+  "oil_price_egp_per_kg": 8800,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Bvlgari/Tygar-41222.html | https://halimperfumes.com/en/brands/essences-parfums/"
+ },
+ {
+  "name_ar": "كايالي فانيلا 28",
+  "name_en": "Vanilla 28",
+  "house": "Kayali",
+  "gender": "مشترك",
+  "family": "شرقي فانيليا",
+  "notes": {
+   "top": [
+    "أوركيد الفانيليا",
+    "ياسمين"
+   ],
+   "heart": [
+    "سكر بني",
+    "حبة التونكا"
+   ],
+   "base": [
+    "عنبر",
+    "خشب عنبري",
+    "مسك",
+    "باتشولي"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومواعيد",
+  "longevity": "٦–٨ ساعات",
+  "oil_price_egp_per_kg": 4100,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Kayali-Fragrances/Vanilla-28-52616.html | https://halimperfumes.com/en/brands/argeville/"
+ },
+ {
+  "name_ar": "كايالى يم بستاشيو جيلاتو 33",
+  "name_en": "Yum Pistachio Gelato 33",
+  "house": "Kayali",
+  "gender": "مشترك",
+  "family": "زهري فواكه جورماند",
+  "notes": {
+   "top": [
+    "فستق",
+    "آيس كريم",
+    "برغموت",
+    "بندق",
+    "روم",
+    "هيل"
+   ],
+   "heart": [
+    "زنبق الوادي",
+    "كمثرى",
+    "ياسمين",
+    "بيوني",
+    "جرانيوم",
+    "خوخ أبيض",
+    "توت العليق"
+   ],
+   "base": [
+    "كريمة مخفوقة",
+    "مارشميلو",
+    "غزل البنات",
+    "حبة التونكا",
+    "ملبن",
+    "صندل",
+    "أرز",
+    "كاكاو"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومواعيد",
+  "longevity": "٤–٦ ساعات",
+  "oil_price_egp_per_kg": 4750,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/Kayali-Fragrances/Yum-Pistachio-Gelato-33-79846.html | https://halimperfumes.com/en/brands/bell/"
+ },
+ {
+  "name_ar": "انجيل شير",
+  "name_en": "Angels' Share",
+  "house": "By Kilian",
+  "gender": "مشترك",
+  "family": "شرقي فانيليا",
+  "notes": {
+   "top": [
+    "كونياك"
+   ],
+   "heart": [
+    "قرفة",
+    "حبة التونكا",
+    "خشب البلوط",
+    "هيديون"
+   ],
+   "base": [
+    "فانيليا",
+    "برالين",
+    "صندل",
+    "لوز مسكر"
+   ]
+  },
+  "season": "الشتاء",
+  "occasion": "سهرات ومواعيد",
+  "longevity": "١٠–١٢ ساعة",
+  "oil_price_egp_per_kg": 4975,
+  "original_price_egp": null,
+  "source": "https://www.fragrantica.com/perfume/By-Kilian/Angels-Share-62615.html | https://halimperfumes.com/en/brands/aromatic/"
+ }
+]
