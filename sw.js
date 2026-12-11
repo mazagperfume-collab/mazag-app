@@ -4,7 +4,7 @@
    لما تنشر تحديث، غيّر رقم CACHE_VERSION.
    ============================================================ */
 
-const CACHE_VERSION = 'mazag-v1';
+const CACHE_VERSION = 'mazag-v2';
 
 const SHELL = [
   './',
@@ -24,9 +24,11 @@ const SHELL = [
   './js/views/orders.js',
   './js/views/customers.js',
   './js/views/catalogue.js',
+  './js/views/oils.js',
   './js/views/invoice.js',
   './js/views/settings.js',
   './data/catalogue.json',
+  './data/oils.json',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-maskable-512.png',
