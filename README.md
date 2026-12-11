@@ -38,7 +38,8 @@ js/pending.js           تمرير بيانات بين الشاشات
 js/views/*.js           شاشات: الرئيسية، المخزون، التركيبات، الأوردرات،
                         العملاء، الكتالوج، الفاتورة، الإعدادات
 data/catalogue.json     كتالوج 50 عطر
-icons/                  أيقونات 192 و 512 و maskable و apple-touch-icon
+icons/                  الأيقونات (48 إلى 512 + maskable 192/512 + apple-touch-icon + favicon)
+favicon.ico             أيقونة المتصفح القديمة (في جذر الموقع)
 ```
 
 ## ملاحظات فنية

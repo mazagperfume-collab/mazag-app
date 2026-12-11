@@ -11,7 +11,6 @@ import blends from './views/blends.js';
 import orders from './views/orders.js';
 import customers from './views/customers.js';
 import catalogue from './views/catalogue.js';
-import oils from './views/oils.js';
 import invoice from './views/invoice.js';
 import settings from './views/settings.js';
 
@@ -21,7 +20,6 @@ const TABS = [
   { id: 'blends', label: 'التركيبات', icon: 'flask' },
   { id: 'orders', label: 'الأوردرات', icon: 'receipt' },
   { id: 'catalogue', label: 'الكتالوج', icon: 'grid' },
-  { id: 'oils', label: 'الزيوت', icon: 'drop' },
 ];
 
 const ROUTES = {
@@ -31,7 +29,6 @@ const ROUTES = {
   orders: { view: orders, title: 'الأوردرات', tab: 'orders' },
   customers: { view: customers, title: 'العملاء', tab: null },
   catalogue: { view: catalogue, title: 'الكتالوج', tab: 'catalogue' },
-  oils: { view: oils, title: 'زيوت الموردين', tab: 'oils' },
   invoice: { view: invoice, title: 'الفاتورة', tab: null },
   settings: { view: settings, title: 'الإعدادات', tab: null },
 };
